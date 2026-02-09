@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Leitor de Posts NOSTR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      height: 100vh;
+    }
+
+    .sidebar {
+      border-right: 1px solid #ddd;
+      min-height: calc(100vh - 56px);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <nav class="navbar navbar-light bg-light border-bottom">
+    <div class="container-fluid">
+      <span class="navbar-brand mb-0 h1">Header</span>
+    </div>
+  </nav>
+
+  <!-- Conteúdo -->
+  <div class="container-fluid">
+    <div class="row">
+
+      <!-- Sidebar -->
+      <aside class="col-12 col-md-3 col-lg-2 sidebar p-3">
+
+        <!-- Busca -->
+        <div class="input-group mb-2">
+          <input type="text" class="form-control" placeholder="Buscar" id="content-pesquisa">
+          <button class="btn btn-outline-secondary" type="button" id="botao-pesquisa">
+            🔍
+          </button>
+        </div>
+
+        <!-- Tags ativas -->
+        <div class="mt-2">
+          <ul id="lista-tags" class="list-inline mb-0"></ul>
+        </div>
+
+      </aside>
+
+
+      <!-- Área principal -->
+      <main class="col-12 col-md-9 col-lg-10 p-4" id="conteudo-principal">
+
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="busca.js"></script>
+</body>
+
+</html>
